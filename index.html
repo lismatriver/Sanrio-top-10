@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanrio Kawaii Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="hero">
+            <div class="hero-copy">
+                <span class="hero-label">Sanrio Friends</span>
+                <h1>Explora tus personajes kawaii favoritos</h1>
+                <p>Tarjetas tiernas con datos curiosos, paletas pastel y animaciones suaves para 10 amigos Sanrio.</p>
+                <a class="hero-button" href="#gallery">Explorar personajes</a>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="hero-card-preview">
+                    <div class="hero-card-icon">🎀</div>
+                    <div class="hero-card-title">Sanrio Universe</div>
+                    <div class="hero-card-pill">Cute & Premium</div>
+                </div>
+                <div class="hero-glow glow-1"></div>
+                <div class="hero-glow glow-2"></div>
+                <div class="hero-symbol heart"></div>
+                <div class="hero-symbol star"></div>
+                <div class="hero-symbol cloud"></div>
+            </div>
+        </header>
+
+        <section class="search-panel">
+            <div class="search-wrapper">
+                <span class="search-icon" aria-hidden="true">🔎</span>
+                <input id="searchInput" type="search" placeholder="Busca tu personaje favorito..." aria-label="Buscar personaje">
+            </div>
+        </section>
+
+        <main id="gallery" class="gallery">
+            <div id="cardsGrid" class="cards-grid"></div>
+            <div id="noResults" class="no-results hidden" role="status">No encontramos ese personaje. Prueba con Hello Kitty, Kuromi o Cinnamoroll.</div>
+        </main>
+
+        <footer class="page-footer">
+            <p>Made with love ♡</p>
+        </footer>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
